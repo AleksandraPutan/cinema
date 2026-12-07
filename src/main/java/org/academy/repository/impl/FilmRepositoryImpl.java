@@ -8,8 +8,8 @@ import java.sql.*;
 import java.util.List;
 
 public class FilmRepositoryImpl implements CrudRepository<Film, Integer> {
-    private static final String CREATE_PERSON_SQL = "INSERT INTO film (name,localDateTime) VALUES (?,?)";
-    private static final String GET_FILM_ID_BY_NAME_AND_DATE_SQL = "SELECT * FROM film WHERE  name=? AND localDateTime =?";
+    private static final String CREATE_PERSON_SQL = "INSERT INTO film (name,local_date_time) VALUES (?,?)";
+    private static final String GET_FILM_ID_BY_NAME_AND_DATE_SQL = "SELECT * FROM film WHERE  name=? AND local_date_time =?";
 
     @Override
     public boolean create(Film film) {

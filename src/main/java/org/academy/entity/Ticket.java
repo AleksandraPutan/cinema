@@ -17,6 +17,13 @@ public class Ticket {
         this.cost = cost;
     }
 
+    public Ticket(Integer id, String filmName, Integer seatNumber, Double cost) {
+        this.id = id;
+        this.filmName = filmName;
+        this.seatNumber = seatNumber;
+        this.cost = cost;
+    }
+
     @Override
     public String toString() {
         return "Ticket{" +

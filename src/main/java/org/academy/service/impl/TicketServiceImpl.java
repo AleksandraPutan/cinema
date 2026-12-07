@@ -20,10 +20,24 @@ public class TicketServiceImpl implements TicketService {
     }
 
     @Override
-    public void readTicketsList(List<Ticket> ticketsList) {
-
+    public void readAllTicketsList(List<Ticket> ticketsList) {
         for (Ticket ticket : ticketsList) {
             System.out.println(ticket);
         }
     }
+
+    @Override
+    public void readFreeTicketsList(List<Ticket> ticketsList) {
+        for (Ticket ticket : ticketsList) {
+            if(!ticket.isBought()){
+                System.out.println(ticket);
+            }
+        }
+    }
+
+    @Override
+    public void buyTicket(Ticket ticket) {
+
+    }
+
 }
