@@ -16,5 +16,14 @@ public interface TicketService {
      * Чтение списка билетов
      * @param ticketsList
      */
-    void readTicketsList(List<Ticket> ticketsList);
+    void readAllTicketsList(List<Ticket> ticketsList);
+
+    /**
+     * Чтение не купленных билетов
+     * @param ticketsList
+     */
+    void readFreeTicketsList(List<Ticket> ticketsList);
+
+    void buyTicket(Ticket ticket);
+
 }
